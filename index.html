@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura | Modern Architecture</title>
+  <meta name="description" content="Aura Architecture - A premium modern architectural firm prioritizing minimalist luxury.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="cursor"></div>
+  
+  <canvas id="webgl-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="logo">Aura.</div>
+    <div class="menu-links">
+      <a href="#about">Philosophy</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content reveal glass">
+      <h1>Designing tomorrow, <br><em>beautifully.</em></h1>
+      <p>We blend space, light, and material to craft environments that transcend the ordinary.</p>
+      <a href="#projects" class="btn">View Our Work</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <div class="about-container reveal glass">
+      <h2 class="section-subtitle">Our Philosophy</h2>
+      <p class="large-text">Space is not merely an empty void; it is the silent language of our lives. At Aura, we design with the profound belief that architecture should evoke emotion, instill tranquility, and stand as a timeless testament to harmony between humanity and nature.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="projects-header reveal glass" style="padding: 1.5rem; display: inline-block;">
+      <h2 class="section-subtitle" style="margin-bottom: 0;">Selected Works</h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-item reveal glass p-glass">
+        <div class="project-image">
+          <img src="/public/project1.png" alt="Warm Minimalist Interior">
+        </div>
+        <div class="project-info">
+          <h3>Lumina Residence</h3>
+          <p>Interior Architecture</p>
+        </div>
+      </div>
+      <div class="project-item reveal glass p-glass">
+        <div class="project-image">
+          <img src="/public/project2.png" alt="Contemporary Commercial Building">
+        </div>
+        <div class="project-info">
+          <h3>The Zenith Block</h3>
+          <p>Commercial Exterior</p>
+        </div>
+      </div>
+      <div class="project-item reveal glass p-glass">
+        <div class="project-image">
+          <img src="/public/project3.png" alt="Luxurious Modern Kitchen">
+        </div>
+        <div class="project-info">
+          <h3>Obsidian Hearth</h3>
+          <p>Bespoke Interiors</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="footer-header reveal glass">
+      <h2>Let's build a legacy.</h2>
+      <p>Reach out to discover how we can design your next visionary project together.</p>
+    </div>
+    
+    <div class="footer-content grid-2 reveal">
+      <!-- Contact Info Box -->
+      <div class="footer-info glass p-glass">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:hello@aura-architecture.com" class="footer-email">hello@aura-architecture.com</a></p>
+        <p>Phone: <a href="tel:+15551234567" class="footer-email">+1 (555) 123-4567</a></p>
+        
+        <div class="footer-socials">
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">ArchDaily</a>
+        </div>
+      </div>
+      
+      <!-- Contact Form Box -->
+      <div class="footer-form glass p-glass">
+        <h3>Enquiry Form</h3>
+        <form>
+          <div class="form-row">
+            <div class="input-group">
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="input-group">
+              <input type="tel" placeholder="Your Phone Number" required>
+            </div>
+          </div>
+          <div class="input-group">
+            <input type="email" placeholder="Your Email Address" required>
+          </div>
+          <div class="input-group">
+            <textarea placeholder="Tell us about the visionary project you have in mind..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn submit-btn">Send Enquiry</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aura Architecture. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
